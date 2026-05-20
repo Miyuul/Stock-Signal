@@ -1,0 +1,8 @@
+matplotlib
+numpy==1.26.4
+pandas==2.2.2
+praw==7.7.1
+python-dotenv==1.0.1
+requests==2.32.3
+streamlit==1.36.0
+vaderSentiment==3.3.2
